@@ -1,0 +1,18 @@
+{
+  "_aciklama": [
+    "BAS GAZA | Turnuva asamalari.",
+    "Kura onaylandiktan sonra grup yarislari A->H sirasiyla oynanir, her gruptan ilk 4 sehir yukselir.",
+    "Son 32 -> Son 16 -> Ceyrek final -> Yari final -> Buyuk final -> Sampiyon.",
+    "Yari finalde elenenler istenirse ucunculuk yarisi yapabilir (ucunculukYarisiAcik)."
+  ],
+  "asamalar": [
+    { "ad": "Gruplar", "anahtar": "group", "takim": 81, "eslesme": 8 },
+    { "ad": "Son 32", "anahtar": "round32", "takim": 32, "eslesme": 16 },
+    { "ad": "Son 16", "anahtar": "round16", "takim": 16, "eslesme": 8 },
+    { "ad": "Ceyrek final", "anahtar": "qf", "takim": 8, "eslesme": 4 },
+    { "ad": "Yari final", "anahtar": "sf", "takim": 4, "eslesme": 2 },
+    { "ad": "Buyuk final", "anahtar": "final", "takim": 2, "eslesme": 1 }
+  ],
+  "ucunculukYarisiAcik": true,
+  "yukselecekTakim": 4
+}

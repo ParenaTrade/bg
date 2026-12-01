@@ -1,0 +1,577 @@
+{
+  "_aciklama": [
+    "BAS GAZA - 81 IL TURKIYE ARABA YARISI | Il verileri.",
+    "plate: iki haneli plaka kodu (string). name: sehir adi. color: araba govde rengi. accent: tamamlayici renk.",
+    "id: benzersiz takim kimligi (city-01 .. city-81).",
+    "Bu dosyayi degistirmek yerine yarisi yonetim panelinden yonet."
+  ],
+  "iller": [
+    {
+      "id": "city-01",
+      "plate": "01",
+      "name": "Adana",
+      "color": "#BE402D",
+      "accent": "#3DDB3F"
+    },
+    {
+      "id": "city-02",
+      "plate": "02",
+      "name": "Adıyaman",
+      "color": "#46DD86",
+      "accent": "#591FE0"
+    },
+    {
+      "id": "city-03",
+      "plate": "03",
+      "name": "Afyonkarahisar",
+      "color": "#AD28E2",
+      "accent": "#EEAB49"
+    },
+    {
+      "id": "city-04",
+      "plate": "04",
+      "name": "Ağrı",
+      "color": "#DADB14",
+      "accent": "#47D7C6"
+    },
+    {
+      "id": "city-05",
+      "plate": "05",
+      "name": "Amasya",
+      "color": "#4FAFD8",
+      "accent": "#DB29BB"
+    },
+    {
+      "id": "city-06",
+      "plate": "06",
+      "name": "Ankara",
+      "color": "#DC3277",
+      "accent": "#7BD11A"
+    },
+    {
+      "id": "city-07",
+      "plate": "07",
+      "name": "Antalya",
+      "color": "#31DA1B",
+      "accent": "#3460EF"
+    },
+    {
+      "id": "city-08",
+      "plate": "08",
+      "name": "Artvin",
+      "color": "#5D3EEF",
+      "accent": "#D53D34"
+    },
+    {
+      "id": "city-09",
+      "plate": "09",
+      "name": "Aydın",
+      "color": "#D7853C",
+      "accent": "#20CF5D"
+    },
+    {
+      "id": "city-10",
+      "plate": "10",
+      "name": "Balıkesir",
+      "color": "#22D8AC",
+      "accent": "#AC3EEA"
+    },
+    {
+      "id": "city-11",
+      "plate": "11",
+      "name": "Bilecik",
+      "color": "#EB47E2",
+      "accent": "#EFE11F"
+    },
+    {
+      "id": "city-12",
+      "plate": "12",
+      "name": "Bingöl",
+      "color": "#ACF028",
+      "accent": "#27A9CE"
+    },
+    {
+      "id": "city-13",
+      "plate": "13",
+      "name": "Bitlis",
+      "color": "#2968D6",
+      "accent": "#E54894"
+    },
+    {
+      "id": "city-14",
+      "plate": "14",
+      "name": "Bolu",
+      "color": "#E6515C",
+      "accent": "#4FEA2A"
+    },
+    {
+      "id": "city-15",
+      "plate": "15",
+      "name": "Burdur",
+      "color": "#33EB5B",
+      "accent": "#3E2ECC"
+    },
+    {
+      "id": "city-16",
+      "plate": "16",
+      "name": "Bursa",
+      "color": "#8433D1",
+      "accent": "#E08952"
+    },
+    {
+      "id": "city-17",
+      "plate": "17",
+      "name": "Çanakkale",
+      "color": "#C7A723",
+      "accent": "#34E5AC"
+    },
+    {
+      "id": "city-18",
+      "plate": "18",
+      "name": "Çankırı",
+      "color": "#3DD6E6",
+      "accent": "#E514EB"
+    },
+    {
+      "id": "city-19",
+      "plate": "19",
+      "name": "Çorum",
+      "color": "#EB1E9C",
+      "accent": "#BADC5B"
+    },
+    {
+      "id": "city-20",
+      "plate": "20",
+      "name": "Denizli",
+      "color": "#5CC62A",
+      "accent": "#3E86E0"
+    },
+    {
+      "id": "city-21",
+      "plate": "21",
+      "name": "Diyarbakır",
+      "color": "#474CE1",
+      "accent": "#E51F3D"
+    },
+    {
+      "id": "city-22",
+      "plate": "22",
+      "name": "Edirne",
+      "color": "#E65A28",
+      "accent": "#10DA2D"
+    },
+    {
+      "id": "city-23",
+      "plate": "23",
+      "name": "Elazığ",
+      "color": "#11E486",
+      "accent": "#8748DB"
+    },
+    {
+      "id": "city-24",
+      "plate": "24",
+      "name": "Erzincan",
+      "color": "#C750DC",
+      "accent": "#DFAD2A"
+    },
+    {
+      "id": "city-25",
+      "plate": "25",
+      "name": "Erzurum",
+      "color": "#C9E133",
+      "accent": "#17D6D9"
+    },
+    {
+      "id": "city-26",
+      "plate": "26",
+      "name": "Eskişehir",
+      "color": "#188BE2",
+      "accent": "#D651AE"
+    },
+    {
+      "id": "city-27",
+      "plate": "27",
+      "name": "Gaziantep",
+      "color": "#D85A7D",
+      "accent": "#77DA34"
+    },
+    {
+      "id": "city-28",
+      "plate": "28",
+      "name": "Giresun",
+      "color": "#3DDB3F",
+      "accent": "#1D32D7"
+    },
+    {
+      "id": "city-29",
+      "plate": "29",
+      "name": "Gümüşhane",
+      "color": "#591FE0",
+      "accent": "#ED5F40"
+    },
+    {
+      "id": "city-30",
+      "plate": "30",
+      "name": "Hakkari",
+      "color": "#EEAB49",
+      "accent": "#3FD586"
+    },
+    {
+      "id": "city-31",
+      "plate": "31",
+      "name": "Hatay",
+      "color": "#47D7C6",
+      "accent": "#AC24D6"
+    },
+    {
+      "id": "city-32",
+      "plate": "32",
+      "name": "Isparta",
+      "color": "#DB29BB",
+      "accent": "#DFE949"
+    },
+    {
+      "id": "city-33",
+      "plate": "33",
+      "name": "Mersin",
+      "color": "#7BD11A",
+      "accent": "#2BAAEE"
+    },
+    {
+      "id": "city-34",
+      "plate": "34",
+      "name": "İstanbul",
+      "color": "#3460EF",
+      "accent": "#D42B68"
+    },
+    {
+      "id": "city-35",
+      "plate": "35",
+      "name": "İzmir",
+      "color": "#D53D34",
+      "accent": "#5DE453"
+    },
+    {
+      "id": "city-36",
+      "plate": "36",
+      "name": "Kars",
+      "color": "#20CF5D",
+      "accent": "#5D35E9"
+    },
+    {
+      "id": "city-37",
+      "plate": "37",
+      "name": "Kastamonu",
+      "color": "#AC3EEA",
+      "accent": "#EF8615"
+    },
+    {
+      "id": "city-38",
+      "plate": "38",
+      "name": "Kayseri",
+      "color": "#EFE11F",
+      "accent": "#26C5A7"
+    },
+    {
+      "id": "city-39",
+      "plate": "39",
+      "name": "Kırklareli",
+      "color": "#27A9CE",
+      "accent": "#E43FD3"
+    },
+    {
+      "id": "city-40",
+      "plate": "40",
+      "name": "Kırşehir",
+      "color": "#E54894",
+      "accent": "#9AE920"
+    },
+    {
+      "id": "city-41",
+      "plate": "41",
+      "name": "Kocaeli",
+      "color": "#4FEA2A",
+      "accent": "#2C5CC3"
+    },
+    {
+      "id": "city-42",
+      "plate": "42",
+      "name": "Konya",
+      "color": "#3E2ECC",
+      "accent": "#DF494D"
+    },
+    {
+      "id": "city-43",
+      "plate": "43",
+      "name": "Kütahya",
+      "color": "#E08952",
+      "accent": "#2BE35C"
+    },
+    {
+      "id": "city-44",
+      "plate": "44",
+      "name": "Malatya",
+      "color": "#34E5AC",
+      "accent": "#8714E1"
+    },
+    {
+      "id": "city-45",
+      "plate": "45",
+      "name": "Manisa",
+      "color": "#E514EB",
+      "accent": "#DAC652"
+    },
+    {
+      "id": "city-46",
+      "plate": "46",
+      "name": "Kahramanmaraş",
+      "color": "#BADC5B",
+      "accent": "#35C6DE"
+    },
+    {
+      "id": "city-47",
+      "plate": "47",
+      "name": "Mardin",
+      "color": "#3E86E0",
+      "accent": "#E01A8A"
+    },
+    {
+      "id": "city-48",
+      "plate": "48",
+      "name": "Muğla",
+      "color": "#E51F3D",
+      "accent": "#71F141"
+    },
+    {
+      "id": "city-49",
+      "plate": "49",
+      "name": "Muş",
+      "color": "#10DA2D",
+      "accent": "#423FD9"
+    },
+    {
+      "id": "city-50",
+      "plate": "50",
+      "name": "Nevşehir",
+      "color": "#8748DB",
+      "accent": "#DE5C21"
+    },
+    {
+      "id": "city-51",
+      "plate": "51",
+      "name": "Niğde",
+      "color": "#DFAD2A",
+      "accent": "#4BECAC"
+    },
+    {
+      "id": "city-52",
+      "plate": "52",
+      "name": "Ordu",
+      "color": "#17D6D9",
+      "accent": "#C649D4"
+    },
+    {
+      "id": "city-53",
+      "plate": "53",
+      "name": "Rize",
+      "color": "#D651AE",
+      "accent": "#B8D82C"
+    },
+    {
+      "id": "city-54",
+      "plate": "54",
+      "name": "Sakarya",
+      "color": "#77DA34",
+      "accent": "#1C79CE"
+    },
+    {
+      "id": "city-55",
+      "plate": "55",
+      "name": "Samsun",
+      "color": "#1D32D7",
+      "accent": "#BE402D"
+    },
+    {
+      "id": "city-56",
+      "plate": "56",
+      "name": "Siirt",
+      "color": "#ED5F40",
+      "accent": "#46DD86"
+    },
+    {
+      "id": "city-57",
+      "plate": "57",
+      "name": "Sinop",
+      "color": "#3FD586",
+      "accent": "#AD28E2"
+    },
+    {
+      "id": "city-58",
+      "plate": "58",
+      "name": "Sivas",
+      "color": "#AC24D6",
+      "accent": "#DADB14"
+    },
+    {
+      "id": "city-59",
+      "plate": "59",
+      "name": "Tekirdağ",
+      "color": "#DFE949",
+      "accent": "#4FAFD8"
+    },
+    {
+      "id": "city-60",
+      "plate": "60",
+      "name": "Tokat",
+      "color": "#2BAAEE",
+      "accent": "#DC3277"
+    },
+    {
+      "id": "city-61",
+      "plate": "61",
+      "name": "Trabzon",
+      "color": "#D42B68",
+      "accent": "#31DA1B"
+    },
+    {
+      "id": "city-62",
+      "plate": "62",
+      "name": "Tunceli",
+      "color": "#5DE453",
+      "accent": "#5D3EEF"
+    },
+    {
+      "id": "city-63",
+      "plate": "63",
+      "name": "Şanlıurfa",
+      "color": "#5D35E9",
+      "accent": "#D7853C"
+    },
+    {
+      "id": "city-64",
+      "plate": "64",
+      "name": "Uşak",
+      "color": "#EF8615",
+      "accent": "#22D8AC"
+    },
+    {
+      "id": "city-65",
+      "plate": "65",
+      "name": "Van",
+      "color": "#26C5A7",
+      "accent": "#EB47E2"
+    },
+    {
+      "id": "city-66",
+      "plate": "66",
+      "name": "Yozgat",
+      "color": "#E43FD3",
+      "accent": "#ACF028"
+    },
+    {
+      "id": "city-67",
+      "plate": "67",
+      "name": "Zonguldak",
+      "color": "#9AE920",
+      "accent": "#2968D6"
+    },
+    {
+      "id": "city-68",
+      "plate": "68",
+      "name": "Aksaray",
+      "color": "#2C5CC3",
+      "accent": "#E6515C"
+    },
+    {
+      "id": "city-69",
+      "plate": "69",
+      "name": "Bayburt",
+      "color": "#DF494D",
+      "accent": "#33EB5B"
+    },
+    {
+      "id": "city-70",
+      "plate": "70",
+      "name": "Karaman",
+      "color": "#2BE35C",
+      "accent": "#8433D1"
+    },
+    {
+      "id": "city-71",
+      "plate": "71",
+      "name": "Kırıkkale",
+      "color": "#8714E1",
+      "accent": "#C7A723"
+    },
+    {
+      "id": "city-72",
+      "plate": "72",
+      "name": "Batman",
+      "color": "#DAC652",
+      "accent": "#3DD6E6"
+    },
+    {
+      "id": "city-73",
+      "plate": "73",
+      "name": "Şırnak",
+      "color": "#35C6DE",
+      "accent": "#EB1E9C"
+    },
+    {
+      "id": "city-74",
+      "plate": "74",
+      "name": "Bartın",
+      "color": "#E01A8A",
+      "accent": "#5CC62A"
+    },
+    {
+      "id": "city-75",
+      "plate": "75",
+      "name": "Ardahan",
+      "color": "#71F141",
+      "accent": "#474CE1"
+    },
+    {
+      "id": "city-76",
+      "plate": "76",
+      "name": "Iğdır",
+      "color": "#423FD9",
+      "accent": "#E65A28"
+    },
+    {
+      "id": "city-77",
+      "plate": "77",
+      "name": "Yalova",
+      "color": "#DE5C21",
+      "accent": "#11E486"
+    },
+    {
+      "id": "city-78",
+      "plate": "78",
+      "name": "Karabük",
+      "color": "#4BECAC",
+      "accent": "#C750DC"
+    },
+    {
+      "id": "city-79",
+      "plate": "79",
+      "name": "Kilis",
+      "color": "#C649D4",
+      "accent": "#C9E133"
+    },
+    {
+      "id": "city-80",
+      "plate": "80",
+      "name": "Osmaniye",
+      "color": "#B8D82C",
+      "accent": "#188BE2"
+    },
+    {
+      "id": "city-81",
+      "plate": "81",
+      "name": "Düzce",
+      "color": "#1C79CE",
+      "accent": "#D85A7D"
+    }
+  ]
+}

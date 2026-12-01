@@ -1,0 +1,18 @@
+{
+  "_aciklama": [
+    "BAS GAZA | Grup kapasiteleri ve grup adlari.",
+    "Kura (Fisher-Yates) sirasiyla sehirler A harfinden baslayarak bu kapasitelere gore dagitilir.",
+    "A-G: 10 takim, H: 11 takim -> toplam 81 takim.",
+    "Degistirmen gerekmez; bozarsan sunucu baslangicta dogrular ve varsayilana duser."
+  ],
+  "gruplar": [
+    { "harf": "A", "kapasite": 10 },
+    { "harf": "B", "kapasite": 10 },
+    { "harf": "C", "kapasite": 10 },
+    { "harf": "D", "kapasite": 10 },
+    { "harf": "E", "kapasite": 10 },
+    { "harf": "F", "kapasite": 10 },
+    { "harf": "G", "kapasite": 10 },
+    { "harf": "H", "kapasite": 11 }
+  ]
+}

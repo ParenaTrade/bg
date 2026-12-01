@@ -1,0 +1,17 @@
+{
+  "name": "bas-gaza",
+  "version": "1.0.0",
+  "private": true,
+  "description": "BAS GAZA - 81 IL TURKIYE ARABA YARISI (TikTok LIVE etkileşimli turnuva)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/run-tests.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "tiktok-live-connector": "^2.5.0"
+  }
+}

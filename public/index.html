@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BAS GAZA · 81 İl Türkiye Şampiyonası</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏁</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="topbar">
+  <div class="brand"><span>🏁</span><span>BAS<b>GAZA</b></span></div>
+  <div class="pill" id="statusPill"><i class="dot"></i><span id="statusText">DEMO</span></div>
+  <div class="stats">
+    <span class="stat" title="Aşama">🏆 <b id="stPhase">ÇEKİLİŞ</b></span>
+    <span class="stat" title="İzleyici">👁 <b id="stViewers">0</b></span>
+    <span class="stat" title="Destek">⚡ <b id="stSupport">0</b></span>
+    <span class="stat" title="Elmas">💎 <b id="stDiamonds">0</b></span>
+  </div>
+  <div class="actions">
+    <button id="btnSound" class="btn gold">🔊 Sesi aç</button>
+    <button id="btnClean" class="btn" title="Sadece sahneyi göster (H)">🎬 Yayın modu</button>
+    <button id="btnFull" class="btn" title="Tam ekran (F)">⛶</button>
+  </div>
+</header>
+
+<main id="layout">
+  <section id="stageWrap">
+    <div id="stage">
+      <canvas id="cv" width="1080" height="1920"></canvas>
+      <div id="hint"><span>Destek 34 · Destek Ankara · Destek 06 yaz, şehrin gaz alsın!</span></div>
+    </div>
+  </section>
+
+  <aside id="side">
+    <!-- TikTok -->
+    <div class="panel">
+      <div class="panel-h">📡 TikTok bağlantısı</div>
+      <form id="liveForm" class="row2" autocomplete="off">
+        <input id="liveUser" placeholder="@kullaniciadi" maxlength="40">
+        <button id="liveBtn" class="go">Bağlan</button>
+      </form>
+      <p class="sub" id="liveMsg">Bağlı değil. Yayın açacak hesabın kullanıcı adını yaz.</p>
+    </div>
+
+    <!-- Turnuva -->
+    <div class="panel">
+      <div class="panel-h">🏆 Turnuva yönetimi <span class="hint" id="phaseBadge">—</span></div>
+      <div class="btns" id="btnsTournament">
+        <button data-act="draw-start" class="pri">🎲 KURAYI BAŞLAT</button>
+        <button data-act="draw-pause">⏸ Kura duraklat</button>
+        <button data-act="draw-resume">▶ Kura devam</button>
+        <button data-act="draw-speed">⚡ Hızlı çekiliş</button>
+        <button data-act="draw-skip">⏭ Animasyonu atla</button>
+        <button data-act="draw-confirm" class="pri">✅ Kura sonuçlarını onayla</button>
+        <button data-act="draw-reset" class="danger">🔁 Yeniden kura</button>
+        <button data-act="tournament-new" class="danger">🗑 Yeni turnuva</button>
+      </div>
+      <div class="btns" id="btnsRace">
+        <button data-act="race-start" class="pri">🏁 Yarışı başlat</button>
+        <button data-act="race-pause">⏸ Duraklat</button>
+        <button data-act="race-resume">▶ Devam ettir</button>
+        <button data-act="race-restart">🔄 Yeniden başlat</button>
+        <button data-act="race-confirm" class="pri">✅ Sonucu onayla</button>
+        <button data-act="next">➡ Sonraki gruba / tura geç</button>
+        <button data-act="bracket">📊 Eşleşmeleri göster</button>
+        <button data-act="groups-screen">👥 Grupları göster</button>
+      </div>
+    </div>
+
+    <!-- Grup sekmeleri -->
+    <div class="panel" id="groupPanel">
+      <div class="panel-h">👥 Gruplar</div>
+      <div class="tabs" id="groupTabs"></div>
+      <div id="groupInfo" class="sub">Kura onaylandıktan sonra gruplar burada görünür.</div>
+    </div>
+
+    <!-- Yarış ayarları -->
+    <div class="panel">
+      <div class="panel-h">⚙️ Yarış ayarları</div>
+      <div class="form">
+        <label>Yarış süresi (sn)<input type="number" id="setDuration" min="5" max="3600" value="180"></label>
+        <label>Hazırlık (sn)<input type="number" id="setPrep" min="0" max="600" value="15"></label>
+        <label>Geri sayım (sn)<input type="number" id="setCount" min="0" max="30" value="5"></label>
+        <label>Destek bekleme (sn)<input type="number" id="setCooldown" min="0" max="60" value="2"></label>
+        <label>Hız çarpanı<input type="number" id="setSpeed" min="0.25" max="8" step="0.25" value="1"></label>
+        <label>Çekiliş hızı
+          <select id="setDrawSpeed"><option value="normal">Normal</option><option value="fast">Hızlı</option></select>
+        </label>
+      </div>
+      <div class="btns tight">
+        <label class="chk"><input type="checkbox" id="setPending"> Bekleyen destek</label>
+        <label class="chk"><input type="checkbox" id="setThird" checked> Üçüncülük yarışı</label>
+        <label class="chk"><input type="checkbox" id="setAuto"> Otomatik ilerle</label>
+        <label class="chk"><input type="checkbox" id="setTurbo" checked> Turbo açık</label>
+        <label class="chk"><input type="checkbox" id="setBoard" checked> Liderlik tablosu</label>
+        <label class="chk"><input type="checkbox" id="setBroadcast"> Yayın modu</label>
+      </div>
+      <div class="btns tight"><button data-act="settings-save" class="pri">💾 Ayarları kaydet</button></div>
+    </div>
+
+    <!-- Demo -->
+    <div class="panel">
+      <div class="panel-h">🧪 Demo kontrol <label class="sw"><input type="checkbox" id="autoDemo" checked><span>Otomatik izleyici</span></label></div>
+      <div class="btns" id="btnsDemo">
+        <button data-demo="istanbul">🏙 İstanbul</button>
+        <button data-demo="ankara">🏙 Ankara</button>
+        <button data-demo="izmir">🏙 İzmir</button>
+        <button data-demo="random">🎲 Rastgele şehir</button>
+        <button data-demo="plus10">⚡ +10 destek</button>
+        <button data-demo="turbo">🚀 Turbo gönder</button>
+        <button data-demo="super">⚡ Süper turbo</button>
+        <button data-demo="rocket">💥 Roket</button>
+        <button data-demo="start">🏁 Yarışı başlat</button>
+        <button data-demo="stop">⏸ Yarışı durdur</button>
+        <button data-demo="reset">🔄 Yeni yarış</button>
+      </div>
+      <form id="chatForm" autocomplete="off">
+        <input id="chatName" placeholder="Kullanıcı" value="Test34" maxlength="16">
+        <input id="chatText" placeholder="Destek 34" maxlength="80">
+        <button>Gönder</button>
+      </form>
+      <p class="sub">Demo yorumları gerçek TikTok yorumu gibi sunucuya gider.</p>
+    </div>
+
+    <!-- Canlı akış -->
+    <div class="panel grow">
+      <div class="panel-h">💬 Canlı akış</div>
+      <ul id="feed"></ul>
+    </div>
+
+    <!-- Duyurular -->
+    <div class="panel">
+      <div class="panel-h">📣 Son bildirimler</div>
+      <ul id="notices" class="notices"><li class="empty">Destekler, hediyeler ve turnuva bildirimleri burada.</li></ul>
+    </div>
+
+    <!-- Hediye kaydı -->
+    <div class="panel">
+      <div class="panel-h">🎁 Hediye kaydı <span class="hint">ad · id · jeton → tür</span></div>
+      <ul id="giftLog"><li class="empty">Henüz hediye gelmedi.</li></ul>
+    </div>
+  </aside>
+</main>
+
+<script src="js/util.js"></script>
+<script src="js/cities.js"></script>
+<script src="js/storage.js"></script>
+<script src="js/cars.js"></script>
+<script src="js/effects.js"></script>
+<script src="js/gifts.js"></script>
+<script src="js/scoring.js"></script>
+<script src="js/leaderboard.js"></script>
+<script src="js/race.js"></script>
+<script src="js/tournament.js"></script>
+<script src="js/draw.js"></script>
+<script src="js/game.js"></script>
+<script src="js/render.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/live.js"></script>
+<script src="js/demo.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

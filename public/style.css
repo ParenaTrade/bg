@@ -1,0 +1,156 @@
+/* BAS GAZA — 81 İL TÜRKİYE ŞAMPİYONASI
+   Renk paleti: siyah · neon kırmızı · turuncu · elektrik mavisi · sarı · beyaz */
+:root {
+  --bg: #07080c;
+  --panel: #10131b;
+  --panel2: #161a25;
+  --line: #242a3a;
+  --red: #ff2d55;
+  --orange: #ff8a1f;
+  --blue: #22d3ff;
+  --yellow: #ffd11a;
+  --white: #f4f7ff;
+  --muted: #8e97ad;
+  --green: #35e08a;
+}
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body {
+  margin: 0; background: var(--bg); color: var(--white);
+  font: 600 14px/1.45 "Nunito", system-ui, sans-serif;
+  overflow: hidden;
+  background-image:
+    radial-gradient(900px 500px at 12% -10%, rgba(255, 45, 85, .16), transparent 60%),
+    radial-gradient(900px 600px at 95% 5%, rgba(34, 211, 255, .13), transparent 60%),
+    radial-gradient(700px 500px at 50% 110%, rgba(255, 138, 31, .10), transparent 60%);
+}
+
+/* ---------- üst bar ---------- */
+#topbar {
+  height: 56px; display: flex; align-items: center; gap: 14px; padding: 0 14px;
+  background: linear-gradient(180deg, #0d1018, #0a0c13);
+  border-bottom: 1px solid var(--line); position: relative; z-index: 5;
+}
+.brand { display: flex; align-items: center; gap: 8px; font: 400 26px/1 "Bebas Neue", sans-serif; letter-spacing: 2px; }
+.brand b { color: var(--orange); font-weight: 400; }
+.brand span:first-child { font-size: 20px; }
+.pill {
+  display: flex; align-items: center; gap: 7px; padding: 5px 12px; border-radius: 999px;
+  background: #171b26; border: 1px solid var(--line); font-size: 12px; font-weight: 800; letter-spacing: .6px;
+}
+.pill .dot { width: 9px; height: 9px; border-radius: 50%; background: var(--muted); }
+.pill.live .dot { background: var(--green); box-shadow: 0 0 10px var(--green); animation: bl 1.2s infinite; }
+.pill.wait .dot { background: var(--yellow); }
+.pill.err .dot { background: var(--red); }
+@keyframes bl { 50% { opacity: .35; } }
+.stats { display: flex; gap: 14px; margin-left: 6px; font-size: 13px; color: var(--muted); }
+.stats b { color: var(--white); font-weight: 800; }
+.actions { margin-left: auto; display: flex; gap: 8px; }
+
+button, .btn {
+  font: 800 13px/1 "Nunito", sans-serif; color: var(--white); background: #1a1f2d;
+  border: 1px solid var(--line); border-radius: 9px; padding: 9px 13px; cursor: pointer;
+  transition: .15s transform, .15s background, .15s border-color;
+}
+button:hover, .btn:hover { background: #232a3c; border-color: #38415a; transform: translateY(-1px); }
+button:active { transform: translateY(0); }
+button:disabled { opacity: .4; cursor: not-allowed; transform: none; }
+.btn.gold { background: linear-gradient(180deg, #ffcf3d, #ff9f0a); color: #241500; border-color: #ffbb2e; }
+.btn.gold:hover { background: linear-gradient(180deg, #ffd95f, #ffb02e); }
+button.pri { background: linear-gradient(180deg, var(--orange), #f56a00); border-color: #ff9c33; color: #201200; }
+button.pri:hover { background: linear-gradient(180deg, #ffa044, #ff7a12); }
+button.danger { background: #2a1220; border-color: #52203a; color: #ff8fa8; }
+button.danger:hover { background: #38162a; }
+
+/* ---------- düzen ---------- */
+#layout { display: flex; height: calc(100% - 56px); }
+#stageWrap { flex: 1; position: relative; overflow: hidden; min-width: 0; background: #000; }
+#stage {
+  position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; transform-origin: 0 0;
+  border-radius: 18px; overflow: hidden; box-shadow: 0 24px 70px rgba(0, 0, 0, .7), 0 0 0 1px #23293a;
+  background: #000;
+}
+#cv { display: block; width: 1080px; height: 1920px; }
+#hint {
+  position: absolute; left: 0; right: 0; bottom: 0; padding: 14px 20px; text-align: center;
+  background: linear-gradient(180deg, transparent, rgba(0, 0, 0, .82));
+  font-size: 30px; font-weight: 800; color: #fff; letter-spacing: .5px; pointer-events: none;
+  text-shadow: 0 3px 10px #000;
+}
+#hint span { color: var(--yellow); }
+
+#side {
+  width: 372px; flex: none; overflow-y: auto; padding: 12px; display: flex; flex-direction: column; gap: 12px;
+  background: #0a0c12; border-left: 1px solid var(--line);
+}
+#side::-webkit-scrollbar { width: 9px; }
+#side::-webkit-scrollbar-thumb { background: #262d40; border-radius: 9px; }
+
+.panel { background: var(--panel); border: 1px solid var(--line); border-radius: 13px; padding: 11px; }
+.panel.grow { flex: 1; min-height: 170px; display: flex; flex-direction: column; }
+.panel-h {
+  font-size: 12px; font-weight: 900; letter-spacing: .8px; text-transform: uppercase; color: #c6cee2;
+  display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 9px;
+}
+.hint { font-weight: 700; color: var(--muted); text-transform: none; letter-spacing: 0; font-size: 11px; }
+.sub { font-size: 12px; color: var(--muted); margin: 7px 0 0; }
+.sub.live { color: var(--green); } .sub.err { color: var(--red); }
+
+.row2 { display: flex; gap: 7px; }
+input, select {
+  font: 700 13px "Nunito", sans-serif; background: #0c0f17; color: var(--white);
+  border: 1px solid var(--line); border-radius: 9px; padding: 9px 10px; width: 100%;
+}
+input:focus, select:focus { outline: none; border-color: var(--blue); }
+button.go { background: linear-gradient(180deg, var(--blue), #0aa6d8); color: #00151d; border-color: #4fdfff; flex: none; }
+button.go.stop { background: linear-gradient(180deg, var(--red), #c8003a); color: #fff; border-color: #ff5c7d; }
+
+.btns { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.btns.tight { margin-top: 8px; }
+.btns button { padding: 9px 7px; font-size: 12px; }
+#btnsTournament, #btnsRace { margin-bottom: 7px; }
+
+.form { display: grid; grid-template-columns: 1fr 1fr; gap: 7px; }
+.form label { font-size: 11px; color: var(--muted); font-weight: 800; display: flex; flex-direction: column; gap: 4px; }
+.form input, .form select { padding: 7px 8px; font-size: 13px; }
+.chk { display: flex; align-items: center; gap: 6px; font-size: 12px; color: #c6cee2; font-weight: 700; }
+.chk input { width: auto; }
+
+.tabs { display: grid; grid-template-columns: repeat(8, 1fr); gap: 4px; }
+.tabs button { padding: 7px 0; font-size: 12px; border-radius: 7px; }
+.tabs button.on { background: linear-gradient(180deg, var(--orange), #f56a00); color: #201200; border-color: #ff9c33; }
+
+#chatForm { display: grid; grid-template-columns: 1fr 1fr auto; gap: 6px; margin-top: 8px; }
+#chatForm button { padding: 9px 11px; }
+
+#feed, #notices, #giftLog { list-style: none; margin: 0; padding: 0; overflow-y: auto; max-height: 260px; }
+.panel.grow #feed { max-height: none; flex: 1; }
+#feed li, #notices li, #giftLog li {
+  display: flex; gap: 8px; align-items: flex-start; padding: 6px 7px; border-radius: 8px;
+  font-size: 12.5px; background: #141824; margin-bottom: 5px; border: 1px solid #1e2434;
+}
+#feed li .av {
+  width: 24px; height: 24px; border-radius: 50%; flex: none; display: grid; place-items: center;
+  font-size: 12px; font-weight: 900; color: #000;
+}
+#feed li .tx, #notices li .tx, #giftLog li { color: #cdd5e8; }
+#feed li b, #giftLog li b { color: #fff; }
+#feed li.gift { border-color: #4a3a12; background: #1e1a0d; }
+#feed li.support { border-color: #134e5e; background: #0b1e26; }
+li.empty { color: var(--muted); background: transparent; border: 1px dashed #262d40; justify-content: center; }
+#giftLog li { display: block; }
+#giftLog li small { display: block; color: var(--muted); margin-top: 2px; }
+.notices li { font-size: 12px; }
+.notices li.reject { border-color: #4a1a2a; color: #ff9db3; }
+.notices li.cooldown { border-color: #4a3a12; color: #ffd98a; }
+.notices li.giftHit { border-color: #134e5e; color: #9ce8ff; }
+
+.sw { display: flex; align-items: center; gap: 6px; font-size: 11px; color: var(--muted); font-weight: 800; }
+.sw input { width: auto; }
+
+/* ---------- yayın modu: sadece sahne ---------- */
+body.clean #topbar, body.clean #side { display: none; }
+body.clean #layout { height: 100%; }
+body.clean #stageWrap { background: #000; }
+body.clean #stage { border-radius: 0; box-shadow: none; }
+body.clean #hint { display: none; }

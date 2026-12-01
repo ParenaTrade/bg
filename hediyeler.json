@@ -1,0 +1,58 @@
+{
+  "_aciklama": [
+    "BAS GAZA | TikTok hediye eslestirme tablosu.",
+    "eslestirme sirasi: once id, sonra ad, sonra en dusuk elmas esigi (jeton) ile buyukten kucuge.",
+    "tur: destek (kisa hiz), turbo (sureli turbo), super (super turbo), rocket (roket efekti).",
+    "hedef: hediyenin gidecegi sehir. 'gonderen' = gonderen kisinin en son Destek verdigi sehir; hic sehir secmediyse hediye birakilir (rastgele bolunmez).",
+    "kombinasyon: 'id' TikTok hediye ID'si, 'ad' TikTok hediye adi. Bos birakilan alan eslestirmede goz ardi edilir.",
+    "Dosyayi kaydedip sayfayi yenilemen yeterli, sunucuyu kapatmana gerek yok."
+  ],
+  "hediyeTurleri": [
+    {
+      "tur": "destek",
+      "etiket": "Kucuk hiz destegi",
+      "ikon": "🌹",
+      "elmasMin": 1,
+      "elmasMax": 9,
+      "hiz": 1.1,
+      "sure": 3
+    },
+    {
+      "tur": "turbo",
+      "etiket": "Turbo",
+      "ikon": "🚀",
+      "elmasMin": 10,
+      "elmasMax": 99,
+      "hiz": 2.6,
+      "sure": 6
+    },
+    {
+      "tur": "super",
+      "etiket": "Super turbo",
+      "ikon": "⚡",
+      "elmasMin": 100,
+      "elmasMax": 999,
+      "hiz": 4.2,
+      "sure": 9
+    },
+    {
+      "tur": "rocket",
+      "etiket": "Roket",
+      "ikon": "💥",
+      "elmasMin": 1000,
+      "elmasMax": 999999999,
+      "hiz": 6.5,
+      "sure": 12
+    }
+  ],
+  "ornekHediyeler": [
+    { "ad": ["Rose", "Gül"], "id": ["5655"], "elmas": 1 },
+    { "ad": ["Heart"], "id": [], "elmas": 5 },
+    { "ad": ["Parfum", "Perfume"], "id": [], "elmas": 20 },
+    { "ad": ["Donut", "Doughnut"], "id": [], "elmas": 30 },
+    { "ad": ["Confetti", "Konfeti"], "id": [], "elmas": 100 },
+    { "ad": ["Galaxy", "Galaksi"], "id": [], "elmas": 1000 },
+    { "ad": ["Sports Car"], "id": [], "elmas": 300 },
+    { "ad": ["Rocket"], "id": [], "elmas": 100 }
+  ]
+}
